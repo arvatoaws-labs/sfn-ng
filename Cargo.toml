@@ -1,6 +1,6 @@
 [package]
 name = "sfn-ng"
-version = "0.3.9"
+version = "0.3.10"
 authors = ["Patrick Robinson <patrick.robinson@bertelsmann.de>", "Stephan Telahr <stephan.telahr@bertelsmann.de>"]
 edition = "2024"
 rust-version = "1.94.1"
@@ -21,13 +21,13 @@ exclude = [
 
 [dependencies]
 aws-config = "1.15.0"
-aws-sdk-cloudformation = "1.147.0"
-aws-sdk-ec2 = "1.290.0"
+aws-sdk-cloudformation = "1.148.0"
+aws-sdk-ec2 = "1.291.0"
 aws-sdk-s3 = "1.166.0"
 aws-sdk-sts = "1.134.0"
 aws-types = "1.8.0"
 aws-smithy-types = "1.10.0"
-tokio = { version = "1.54.2", features = ["full"] }
+tokio = { version = "1.55.0", features = ["full"] }
 clap = { version = "4.6.10", features = ["derive"] }
 colored = "3.1.1"
 itertools = "0.15.0"
